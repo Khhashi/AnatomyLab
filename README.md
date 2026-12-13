@@ -1,1 +1,37 @@
-# Anatix-
+<img src="docs/screenshots/readme/logo.svg" width="72" alt="Anatix-logo" />
+
+# Anatix
+
+![Status](https://img.shields.io/badge/status-planlegging-7061D9)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?logo=threedotjs)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+
+AI-powered learning platform for medical students. Explore human anatomy in 3D, understand diseases and learn with an interactive AI tutor.
+
+**[Prosjektplan](docs/PLAN.md)** | **[Arkitektur](docs/ARCHITECTURE.md)** | **[Design](docs/DESIGN.md)** | **[Bidrag](CONTRIBUTING.md)**
+
+## Planlagte funksjoner
+
+- Utforsk menneskekroppen i 3D, lag for lag
+- Lær anatomi med en AI-foreleser som styrer modellen
+- Visualiser organfunksjoner og sykdommer
+- Test kunnskapen med interaktive oppgaver
+- Følg egen læringsprogresjon
+
+## Teknologi
+
+Next.js, TypeScript, Tailwind CSS · Three.js, React Three Fiber · OpenAI API · PostgreSQL · GitHub Actions
+
+## Ressurser
+
+- [Prosjektplan](docs/PLAN.md)
+- [Arkitektur](docs/ARCHITECTURE.md)
+- [Datakilder og faglig kvalitet](docs/DATA-SOURCES.md)
+- [Bidragsguide](CONTRIBUTING.md)
+- [Retningslinjer for god oppførsel](CODE_OF_CONDUCT.md)
+- [Sikkerhetspolicy](SECURITY.md)
+- [MIT-lisens](LICENSE) ([engelsk original](LICENSE.en.md))
+
+Anatix er i planleggingsfasen. Det er et læringsverktøy, ikke for diagnostikk eller kliniske beslutninger. Medisinsk innhold må kvalitetssikres før bruk.
