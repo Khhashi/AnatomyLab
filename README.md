@@ -17,18 +17,19 @@ AI-powered learning platform for medical students. Explore human anatomy in 3D, 
 - Utforsk menneskekroppen i 3D, lag for lag
 - Lær anatomi med en AI-foreleser som styrer modellen
 - Visualiser organfunksjoner og sykdommer
-- Test kunnskapen med interaktive oppgaver
+- Tren med tidligere eksamensoppgaver der gjenbruk er godkjent, og egne faglig kontrollerte quizoppgaver
 - Følg egen læringsprogresjon
 
 ## Teknologi
 
-Next.js, TypeScript, Tailwind CSS · Three.js, React Three Fiber · OpenAI API · PostgreSQL · GitHub Actions
+Next.js, TypeScript, Tailwind CSS · Three.js, React Three Fiber · OpenAI API · PostgreSQL, pgvector · GitHub Actions
 
 ## Ressurser
 
 - [Prosjektplan](docs/PLAN.md)
 - [Arkitektur](docs/ARCHITECTURE.md)
 - [Datakilder og faglig kvalitet](docs/DATA-SOURCES.md)
+- [Eksamenstrening og import](docs/EXAM-TRAINING.md)
 - [Bidragsguide](CONTRIBUTING.md)
 - [Retningslinjer for god oppførsel](CODE_OF_CONDUCT.md)
 - [Sikkerhetspolicy](SECURITY.md)
