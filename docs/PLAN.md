@@ -54,4 +54,4 @@ Students should be able to complete a heart module, understand the path of the b
 
 ## 7. Way of working
 
-One issue per well-defined task, small pull requests in English and expert review of medical content. No dates have been set yet.
+One issue per well-defined task, pull requests of about 150–200 lines of code in English and expert review of medical content. No dates have been set yet.
