@@ -1,4 +1,4 @@
-# Anatix – Design
+# AnatomyLab – Design
 
 Utgangspunktet er det godkjente mørke designkonseptet med lilla aksentfarge.
 

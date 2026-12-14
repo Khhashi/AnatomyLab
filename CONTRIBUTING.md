@@ -1,4 +1,4 @@
-# Bidra til Anatix
+# Bidra til AnatomyLab
 
 Takk for at du vil bidra!
 

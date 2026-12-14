@@ -1,4 +1,4 @@
-# Anatix – Arkitektur
+# AnatomyLab – Arkitektur
 
 Dette dokumentet beskriver planlagt arkitektur. Ingen komponenter er implementert.
 

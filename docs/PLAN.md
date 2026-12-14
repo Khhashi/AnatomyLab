@@ -1,4 +1,4 @@
-# Anatix – Prosjektplan
+# AnatomyLab – Prosjektplan
 
 **[README](../README.md)** | **[Arkitektur](ARCHITECTURE.md)** | **[Datakilder](DATA-SOURCES.md)**
 

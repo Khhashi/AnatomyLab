@@ -1,4 +1,4 @@
-# Anatix – Eksamenstrening og import
+# AnatomyLab – Eksamenstrening og import
 
 **[README](../README.md)** | **[Datakilder](DATA-SOURCES.md)** | **[Arkitektur](ARCHITECTURE.md)**
 

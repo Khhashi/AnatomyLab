@@ -1,6 +1,6 @@
-<img src="docs/screenshots/readme/logo.svg" width="72" alt="Anatix-logo" />
+<img src="docs/screenshots/readme/logo.svg" width="72" alt="AnatomyLab-logo" />
 
-# Anatix
+# AnatomyLab
 
 ![Status](https://img.shields.io/badge/status-planlegging-7061D9)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs)
@@ -35,4 +35,4 @@ Next.js, TypeScript, Tailwind CSS · Three.js, React Three Fiber · OpenAI API �
 - [Sikkerhetspolicy](SECURITY.md)
 - [MIT-lisens](LICENSE) ([engelsk original](LICENSE.en.md))
 
-Anatix er i planleggingsfasen. Det er et læringsverktøy, ikke for diagnostikk eller kliniske beslutninger. Medisinsk innhold må kvalitetssikres før bruk.
+AnatomyLab er i planleggingsfasen. Det er et læringsverktøy, ikke for diagnostikk eller kliniske beslutninger. Medisinsk innhold må kvalitetssikres før bruk.
