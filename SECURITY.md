@@ -1,14 +1,14 @@
-# Sikkerhetspolicy
+# Security Policy
 
-Ikke publiser detaljer om sårbarheter i en offentlig issue. Bruk GitHubs private sårbarhetsrapportering dersom tilgjengelig, eller be prosjekteieren om privat kontakt.
+Do not publish vulnerability details in a public issue. Use GitHub's private vulnerability reporting if available, or ask the project owner for private contact.
 
-## Planlagte krav
+## Planned requirements
 
-- Ingen pasientdata eller klinisk bruk
-- API-nøkler lagres på serveren, aldri i klient eller repo
-- Valider AI-handlinger og brukerinput
-- Tilgangskontroll for studentdata og begrenset datalagring
-- Avhengighetsskanning og automatiske tester i CI
-- Faglige feil rapporteres uten sensitive personopplysninger
+- No patient data or clinical use
+- API keys stored on the server, never in the client or the repository
+- Validate AI actions and user input
+- Access control for student data and limited data storage
+- Dependency scanning and automated tests in CI
+- Content errors are reported without sensitive personal information
 
-Ingen av kontrollene er implementert ennå.
+None of these controls have been implemented yet.

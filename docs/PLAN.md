@@ -1,57 +1,57 @@
-# AnatomyLab – Prosjektplan
+# AnatomyLab – Project Plan
 
-**[README](../README.md)** | **[Arkitektur](ARCHITECTURE.md)** | **[Datakilder](DATA-SOURCES.md)**
+**[README](../README.md)** | **[Architecture](ARCHITECTURE.md)** | **[Data sources](DATA-SOURCES.md)**
 
-## 1. Mål
+## 1. Goal
 
-Gjøre det enklere for medisinstudenter å forstå anatomi og fysiologi gjennom interaktive 3D-modeller, faglig kvalitetssikret undervisning og en AI-foreleser. Første målgruppe er norske medisinstudenter.
+Make it easier for medical students to understand anatomy and physiology through interactive 3D models, expert-checked teaching and an AI lecturer. The first target group is Norwegian medical students.
 
-## 2. Første versjon (MVP)
+## 2. First version (MVP)
 
-Avgrens til hjertet og sirkulasjonssystemet. Prioriter BodyParts3D, faglig godkjente kilder og egne quizoppgaver; ta inn tidligere eksamener først når rettighetene er avklart. Studenten kan rotere hjertet, velge strukturer, følge blodets vei, stille spørsmål og identifisere strukturer i quiz. AI skal kunne fremheve valgte strukturer og vise kilder.
+Limit the scope to the heart and the circulatory system. Prioritise BodyParts3D, expert-approved sources and our own quiz questions; add past exams only once the rights are clear. Students can rotate the heart, select structures, follow the path of the blood, ask questions and identify structures in a quiz. The AI should be able to highlight selected structures and show sources.
 
-## 3. Utviklingsplan
+## 3. Development plan
 
-| Fase | Leveranse | Ferdig når |
+| Phase | Deliverable | Done when |
 |---|---|---|
-| 1. Grunnlag | Brukerintervjuer, læringsmål, lisenser | Faglig omfang og lovlige datakilder er avklart |
-| 2. Grensesnitt | Next.js, navigasjon, mørkt tema, 3D-visning, AI-panel | Hovedflyten kan prøves på nett |
-| 3. 3D-anatomi | Hjertemodell, rotasjon, zoom, lag og strukturvalg | Modell og etiketter er verifisert av fagperson |
-| 4. AI-foreleser | Norsk dialog, RAG med godkjente kilder og modellstyring | AI markerer korrekte strukturer og håndterer usikkerhet |
-| 5. Sykdomssimulering | Blodstrøm og illustrert hjerteinfarkt | Illustrasjon og forklaring er faglig godkjent |
-| 6. Eksamenstrening | Import av godkjente eksamenssett, strukturquiz og progresjon | Oppgaver har tydelig opphav, fasit og faglig godkjenning |
-| 7. Pilot | Tilgjengelighet, ytelse, sikkerhet og studenttesting | Prioriterte funn er rettet |
-| 8. Videreutvikling | Flere organer, tale, læringsplan og radiologi | Nytt omfang er prioritert ut fra pilot |
+| 1. Foundation | User interviews, learning goals, licences | Scope and lawful data sources are clear |
+| 2. Interface | Next.js, navigation, dark theme, 3D view, AI panel | The main flow can be tried online |
+| 3. 3D anatomy | Heart model, rotation, zoom, layers and structure selection | Model and labels have been verified by an expert |
+| 4. AI lecturer | Dialogue in Norwegian, RAG with approved sources and model control | The AI highlights the correct structures and handles uncertainty |
+| 5. Disease simulation | Blood flow and an illustrated heart attack | Illustration and explanation are expert-approved |
+| 6. Exam training | Import of approved exam sets, structure quiz and progress | Questions have a clear origin, answer key and expert approval |
+| 7. Pilot | Accessibility, performance, security and student testing | Priority findings are fixed |
+| 8. Further development | More organs, speech, study plan and radiology | New scope is prioritised based on the pilot |
 
-## 4. Arbeidsliste
+## 4. Task list
 
-- [ ] Intervjue medisinstudenter og faglærere
-- [ ] Avklare modell- og innholdslisenser
-- [ ] Kontakte UiO og NTNU om gjenbruk av oppgaver og sensorveiledninger
-- [ ] Registrere kilder, versjoner og rettigheter før import
-- [ ] Lage importflyt for godkjente PDF-er og API-data
-- [ ] Lage faglig godkjenningsflyt og koble spørsmål til anatomiske ID-er
-- [ ] Definere læringsmål for hjertet
-- [ ] Lage grunnstruktur og navigasjon
-- [ ] Lage 3D-visning og strukturvelger
-- [ ] Lage AI-panel med kildehenvisninger og søk i godkjente kilder (RAG)
-- [ ] Teste at AI avstår fra svar uten tilstrekkelig faggrunnlag
-- [ ] Lage kontroll for kildeoppdateringer og tilbaketrekking av innhold
-- [ ] Koble AI til tillatte 3D-handlinger
-- [ ] Lage animasjon av blodstrøm
-- [ ] Lage faglig kontrollert sykdomsillustrasjon
-- [ ] Lage strukturquiz og læringsprogresjon
-- [ ] Teste medisinsk korrekthet, sikkerhet og tilgjengelighet
-- [ ] Gjennomføre studentpilot
+- [ ] Interview medical students and teachers
+- [ ] Clarify model and content licences
+- [ ] Contact the University of Oslo and NTNU about reusing exam questions and grading guidelines
+- [ ] Record sources, versions and rights before import
+- [ ] Build an import flow for approved PDFs and API data
+- [ ] Build an expert approval flow and link questions to anatomical IDs
+- [ ] Define learning goals for the heart
+- [ ] Build the basic structure and navigation
+- [ ] Build the 3D view and structure picker
+- [ ] Build the AI panel with source references and search in approved sources (RAG)
+- [ ] Test that the AI declines to answer without enough source material
+- [ ] Build checks for source updates and retraction of content
+- [ ] Connect the AI to allowed 3D actions
+- [ ] Build a blood flow animation
+- [ ] Build an expert-checked disease illustration
+- [ ] Build a structure quiz and learning progress
+- [ ] Test medical correctness, security and accessibility
+- [ ] Run a student pilot
 
-## 5. Avgrensning
+## 5. Scope limits
 
-Ingen pasientdata, diagnostikk, individuell behandling eller klinisk bruk. MR/CT og fullstendig kroppsatlas utsettes til etter MVP. Designkonseptet er ikke en verifisert anatomisk modell.
+No patient data, diagnosis, individual treatment or clinical use. MRI/CT and a full body atlas are postponed until after the MVP. The design concept is not a verified anatomical model.
 
-## 6. Suksesskriterier
+## 6. Success criteria
 
-Studenter skal kunne fullføre en hjertemodul, forstå blodets vei og identifisere sentrale strukturer. Mål læringsutbytte med før- og ettertest, brukervennlighet og faglig korrekthet. Sammenlign med eksisterende læremidler før utvidelse.
+Students should be able to complete a heart module, understand the path of the blood and identify key structures. Measure learning outcomes with before and after tests, usability and scientific correctness. Compare with existing learning materials before expanding.
 
-## 7. Arbeidsform
+## 7. Way of working
 
-Én issue per avgrenset oppgave, små pull requests på norsk og faglig gjennomgang av medisinsk innhold. Ingen datoer er fastsatt ennå.
+One issue per well-defined task, small pull requests in English and expert review of medical content. No dates have been set yet.

@@ -1,18 +1,18 @@
-# Bidra til AnatomyLab
+# Contributing to AnatomyLab
 
-Takk for at du vil bidra!
+Thanks for wanting to contribute!
 
-## Slik jobber vi
+## How we work
 
-1. Finn eller opprett en issue.
-2. Lag en egen gren.
-3. Gjør endringen og legg til relevante tester når kode er tilgjengelig.
-4. Åpne en pull request som lukker issuen.
+1. Find or create an issue.
+2. Create a separate branch.
+3. Make your change and add relevant tests once there is code.
+4. Open a pull request that closes the issue.
 
-- Én issue per pull request, helst under 300 linjer.
-- Skriv korte commit-meldinger og PR-beskrivelser på norsk.
-- Oppdater dokumentasjonen når noe endres.
-- Medisinske endringer krever faglige kilder og gjennomgang.
-- Ikke legg pasientdata, API-nøkler eller ulisensierte modeller i repoet.
+- One issue per pull request, preferably under 300 lines.
+- Write short commit messages and PR descriptions in English.
+- Update the documentation when something changes.
+- Medical changes require scientific sources and expert review.
+- Do not add patient data, API keys or unlicensed models to the repository.
 
-Prosjektet er i planleggingsfasen.
+The project is in the planning stage.

@@ -1,5 +1,5 @@
-# Regler for oppførsel
+# Code of Conduct
 
-Alle skal kunne delta i AnatomyLab uten trakassering eller diskriminering. Bruk vennlig og inkluderende språk, vis respekt for andres erfaringer og gi saklig kritikk. Trusler, diskriminering, personangrep og deling av private opplysninger uten samtykke godtas ikke.
+Everyone should be able to take part in AnatomyLab without harassment or discrimination. Use friendly and inclusive language, respect other people's experiences and give constructive criticism. Threats, discrimination, personal attacks and sharing private information without consent are not accepted.
 
-Meld brudd privat til prosjekteieren. Brudd kan føre til advarsel, fjerning av innhold eller utestengelse.
+Report violations privately to the project owner. Violations may lead to a warning, removal of content or a ban.

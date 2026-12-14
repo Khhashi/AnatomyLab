@@ -1,56 +1,56 @@
-# AnatomyLab – Eksamenstrening og import
+# AnatomyLab – Exam Training and Import
 
-**[README](../README.md)** | **[Datakilder](DATA-SOURCES.md)** | **[Arkitektur](ARCHITECTURE.md)**
+**[README](../README.md)** | **[Data sources](DATA-SOURCES.md)** | **[Architecture](ARCHITECTURE.md)**
 
-## Mål
+## Goal
 
-Studenten skal kunne øve på anatomi ved å identifisere strukturer i 3D, svare på spørsmål og få faglig begrunnelse med kilder. Start med hjertet og sirkulasjonssystemet.
+Students should be able to practise anatomy by identifying structures in 3D, answering questions and getting a scientific explanation with sources. Start with the heart and the circulatory system.
 
-## Oppgavetyper
+## Question types
 
-| Type | Opphav | Visning |
+| Type | Origin | Display |
 |---|---|---|
-| Tidligere eksamensoppgave | Offisielt eksamenssett med tillatelse | Universitet, emne, semester og originalkilde |
-| Egen øvingsoppgave | Skrevet av prosjektet og faglig kontrollert | Merkes egenlaget |
-| AI-generert øvingsoppgave | Godkjent faggrunnlag og faglig kontroll | Merkes AI-generert; ikke tidligere eksamen |
+| Past exam question | Official exam set with permission | University, course, semester and original source |
+| Own practice question | Written by the project and checked by an expert | Marked as our own |
+| AI-generated practice question | Approved source material and expert review | Marked as AI-generated; not a past exam |
 
-Offisielle oppgaver og AI-genererte oppgaver skal aldri blandes uten tydelig merking. Sensorveiledninger kan være utdaterte. Fasit må kontrolleres mot aktuell fagkunnskap.
+Official questions and AI-generated questions must never be mixed without clear labelling. Grading guidelines may be outdated. Answer keys must be checked against current knowledge.
 
-## Importflyt (planlagt)
+## Import flow (planned)
 
 ```mermaid
 flowchart TD
-  A[Kilderegister] --> B{Gjenbruk avklart?}
-  B -->|Nei| C[Kun lenke til original]
-  B -->|Ja| D[PDF eller tillatt API]
-  D --> E[Uttrekk og normalisering]
-  E --> F[Koble oppgave og fasit]
-  F --> G[Faglig gjennomgang]
-  G --> H{Godkjent?}
-  H -->|Nei| I[Retting eller avvisning]
-  H -->|Ja| J[Publiser i oppgavebank]
-  J --> K[Quiz og 3D-visning]
+  A[Source register] --> B{Reuse cleared?}
+  B -->|No| C[Link to original only]
+  B -->|Yes| D[PDF or allowed API]
+  D --> E[Extraction and normalisation]
+  E --> F[Link question and answer key]
+  F --> G[Expert review]
+  G --> H{Approved?}
+  H -->|No| I[Correction or rejection]
+  H -->|Yes| J[Publish to question bank]
+  J --> K[Quiz and 3D view]
 ```
 
-Bruk en PDF-parser, og manuell kontroll av tabeller, figurer, nummerering og fasit. Bevar sidehenvisning, semester og versjon. Bilder kan ha egne rettigheter. Bruk innholdshash for duplikater og idempotent import. Registrer status: avventer rettigheter, kladd, til fagkontroll, godkjent eller trukket tilbake.
+Use a PDF parser, and check tables, figures, numbering and answer keys by hand. Keep page references, semester and version. Images may have their own rights. Use a content hash for duplicates and idempotent import. Record the status: awaiting rights, draft, in expert review, approved or retracted.
 
-## Studentflyt
+## Student flow
 
-1. Velg emne og oppgavetype.
-2. Svar på flervalg eller velg en struktur på 3D-modellen.
-3. Vis fasit og faglig forklaring etter innsending.
-4. Fremhev korrekt struktur dersom kobling til modellen er validert.
-5. Lagre progresjon og foreslå relevante repetisjonsoppgaver.
+1. Choose a topic and question type.
+2. Answer a multiple-choice question or select a structure on the 3D model.
+3. Show the answer and the scientific explanation after submitting.
+4. Highlight the correct structure if the link to the model has been validated.
+5. Save progress and suggest relevant review questions.
 
-Eksempel (egenlaget): Hvilken klaff ligger mellom venstre atrium og venstre ventrikkel? Fasit: mitralklaffen. Koble oppgaven til den validerte 3D-strukturen og vis en godkjent faglig kilde.
+Example (our own): Which valve lies between the left atrium and the left ventricle? Answer: the mitral valve. Link the question to the validated 3D structure and show an approved scientific source.
 
-## Før første pilot
+## Before the first pilot
 
-- [ ] Avklare rettigheter med universitetene
-- [ ] Definere læringsmål og oppgaveformat
-- [ ] Importere et lite godkjent testsett eller bruke egne oppgaver
-- [ ] Kontrollere fasit, kildehenvisninger og 3D-koblinger
-- [ ] Teste at utkast og trukket innhold aldri vises til studenter
-- [ ] Gjennomføre pilot med medisinstudenter og fagperson
+- [ ] Clarify rights with the universities
+- [ ] Define learning goals and question format
+- [ ] Import a small approved test set or use our own questions
+- [ ] Check answer keys, source references and 3D links
+- [ ] Test that drafts and retracted content are never shown to students
+- [ ] Run a pilot with medical students and an expert
 
-Ingen eksamensfiler eller fagtekster er importert ennå. Planen gir ikke tillatelse til kommersiell gjenbruk.
+No exam files or course texts have been imported yet. This plan does not grant permission for commercial reuse.

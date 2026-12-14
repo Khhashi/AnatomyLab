@@ -1,11 +1,11 @@
 # AnatomyLab – Design
 
-Utgangspunktet er det godkjente mørke designkonseptet med lilla aksentfarge.
+The starting point is the approved dark design concept with a purple accent colour.
 
-- Venstre: navigasjon for 3D-anatomi, AI-foreleser, sykdomssimulering, eksamenstrening, radiologi og læringsplan.
-- Midten: interaktiv anatomisk 3D-modell med lagkontroller, strukturvalg, rotasjon og zoom.
-- Høyre: AI-foreleser, notater og quiz; samtale og visuelle forklaringer.
-- Topp: søk etter strukturer, funksjoner og sykdommer.
-- Mobil: én hovedvisning med veksling mellom 3D og AI-panel.
+- Left: navigation for 3D anatomy, AI lecturer, disease simulation, exam training, radiology and study plan.
+- Centre: interactive 3D anatomical model with layer controls, structure selection, rotation and zoom.
+- Right: AI lecturer, notes and quiz; conversation and visual explanations.
+- Top: search for structures, functions and diseases.
+- Mobile: one main view with switching between 3D and the AI panel.
 
-Første versjon viser hjertet, ikke hele kroppen. Designillustrasjonen skal legges i docs/screenshots/readme/design.png når bildefilen er lastet opp. Konseptet er ikke et anatomisk referansebilde.
+The first version shows the heart, not the whole body. The design illustration will be placed in docs/screenshots/readme/design.png once the image file has been uploaded. The concept is not an anatomical reference image.

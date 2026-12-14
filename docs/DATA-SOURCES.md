@@ -1,39 +1,39 @@
-# Datakilder og faglig kvalitet
+# Data Sources and Content Quality
 
-**[README](../README.md)** | **[Prosjektplan](PLAN.md)** | **[Eksamenstrening](EXAM-TRAINING.md)**
+**[README](../README.md)** | **[Project plan](PLAN.md)** | **[Exam training](EXAM-TRAINING.md)**
 
-Kandidatlisten er ikke en bekreftelse på gjenbruksrettigheter eller ferdige integrasjoner.
+This list of candidates does not confirm reuse rights or finished integrations.
 
-## Norske eksamensarkiver
+## Norwegian exam archives
 
-| Kilde | Innhold | Tilgang og bruk |
+| Source | Content | Access and use |
 |---|---|---|
-| [UiO – tidligere eksamensoppgaver](https://www.uio.no/studier/program/medisin/tidligere-eksamensoppgaver/index.html) | Medisineksamener og sensorveiledninger | Offisielt arkiv; avklar rettigheter |
-| [NTNU – medisineksamener](https://i.ntnu.no/wiki/-/wiki/Norsk/Eksamensoppgaver%20-%20Medisin%20-%20MH) | Tidligere oppgaver | Offisielt arkiv; avklar rettigheter |
-| [Felles avsluttende deleksamen](https://www.uio.no/studier/program/medisin/tidligere-eksamensoppgaver/felles-avsluttende-deleksamen/index.html) | Oppgaver og psykometrinotater | Avklar rettigheter og faglig relevans |
-| [NOKUT – AFB](https://www.nokut.no/utdanningskvalitet/nasjonal-deleksamen/nasjonal-deleksamen-i-anatomi-fysiologi-og-biokjemi-afb/) | Anatomi, fysiologi og biokjemi | Sykepleiernivå, ikke medisineksamen; avklar gjenbruk |
+| [University of Oslo – past exams](https://www.uio.no/studier/program/medisin/tidligere-eksamensoppgaver/index.html) | Medical exams and grading guidelines | Official archive; rights must be clarified |
+| [NTNU – medical exams](https://i.ntnu.no/wiki/-/wiki/Norsk/Eksamensoppgaver%20-%20Medisin%20-%20MH) | Past exam questions | Official archive; rights must be clarified |
+| [Joint final part exam](https://www.uio.no/studier/program/medisin/tidligere-eksamensoppgaver/felles-avsluttende-deleksamen/index.html) | Questions and psychometric notes | Clarify rights and relevance |
+| [NOKUT – AFB](https://www.nokut.no/utdanningskvalitet/nasjonal-deleksamen/nasjonal-deleksamen-i-anatomi-fysiologi-og-biokjemi-afb/) | Anatomy, physiology and biochemistry | Nursing level, not a medical exam; clarify reuse |
 
-## Anatomiske modeller og medisinsk fagstoff
+## Anatomical models and medical content
 
-| Kilde | Bruk | Rettigheter og tilgang |
+| Source | Use | Rights and access |
 |---|---|---|
-| [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html) | 3D-modeller til GLB | [CC BY 4.0 for aktuelle nedlastingsdata](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html); kontroller filversjon, opphav og kreditering |
-| [Z-Anatomy](https://github.com/Z-Anatomy/Models-of-human-anatomy) | Alternative 3D-modeller | Kontroller CC BY-SA-vilkår og tredjepartsrettigheter per modell |
-| [Helsedirektoratet](https://utvikler.helsedirektoratet.no/) | Norske retningslinjer og faglige råd | Åpne API-er; kontroller vilkår og relevans |
-| [PMC Open Access Subset](https://pmc.ncbi.nlm.nih.gov/tools/openftlist/) | Fagartikler | Godkjente API-er; filtrer etter artikkellisenser og faglig kvalitet |
-| [OpenStax Anatomy and Physiology 2e](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-introduction) | Anatomi og fysiologi | [CC BY-NC-SA og kommersielle begrensninger](https://help.openstax.org/s/article/Commercial-use-under-the-Creative-Commons-License); avklar tillatelse før kommersiell gjenbruk |
+| [BodyParts3D](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html) | 3D models converted to GLB | [CC BY 4.0 for current download data](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html); check file version, origin and attribution |
+| [Z-Anatomy](https://github.com/Z-Anatomy/Models-of-human-anatomy) | Alternative 3D models | Check CC BY-SA terms and third-party rights per model |
+| [Norwegian Directorate of Health](https://utvikler.helsedirektoratet.no/) | Norwegian guidelines and professional advice | Open APIs; check terms and relevance |
+| [PMC Open Access Subset](https://pmc.ncbi.nlm.nih.gov/tools/openftlist/) | Scientific articles | Approved APIs; filter by article licence and quality |
+| [OpenStax Anatomy and Physiology 2e](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-introduction) | Anatomy and physiology | [CC BY-NC-SA and commercial restrictions](https://help.openstax.org/s/article/Commercial-use-under-the-Creative-Commons-License); clarify permission before commercial reuse |
 
-BodyParts3D-arkivet opplyste 26. november 2026 at nedlastingsdata er oppdatert til CC BY 4.0 ([lisensmelding](https://dbarchive.biosciencedbc.jp/update_histories/180)). Eldre kopier og bearbeidede modeller kan ha andre vilkår.
+On 26 November 2026 the BodyParts3D archive stated that its download data had been updated to CC BY 4.0 ([licence notice](https://dbarchive.biosciencedbc.jp/update_histories/180)). Older copies and modified models may have other terms.
 
-## Import og kvalitetssikring
+## Import and quality assurance
 
-1. Registrer utgiver, lenke, dokumentversjon, dato, lisens og tillatelse.
-2. Avklar lagring, bearbeiding, AI-indeksering, visning, kommersiell bruk og kreditering.
-3. Importer kun godkjent materiale via tillatt API eller godkjent filnedlasting. Ingen omgåelse av innlogging.
-4. Koble fagtekst og modeller til læringsmål, norske/latinske termer og struktur-ID-er.
-5. Fagperson kontrollerer anatomi, svar og illustrasjoner før publisering.
-6. Vis kildehenvisninger i AI-svar og oppgaver. Kontroller kilderevisjoner og avpubliser innhold ved behov.
+1. Record publisher, link, document version, date, licence and permission.
+2. Clarify storage, modification, AI indexing, display, commercial use and attribution.
+3. Import only approved material through an allowed API or approved file download. No bypassing of logins.
+4. Link course text and models to learning goals, Norwegian/Latin terms and structure IDs.
+5. An expert checks anatomy, answers and illustrations before publishing.
+6. Show source references in AI answers and questions. Check source revisions and unpublish content when needed.
 
-Hvis rettigheter er uklare, behold kun lenke og nødvendig bibliografisk metadata; ikke kopier eller indekser teksten. Tredjepartsinnhold omfattes ikke automatisk av prosjektets MIT-lisens.
+If rights are unclear, keep only the link and the necessary bibliographic metadata; do not copy or index the text. Third-party content is not automatically covered by the project's MIT License.
 
-Prioritet for MVP: BodyParts3D, egne faglig godkjente oppgaver og relevante godkjente fagkilder. UiO og NTNU prioriteres for dialog om eksamensgjenbruk. Ingen pasientdata.
+MVP priority: BodyParts3D, our own expert-approved questions and relevant approved scientific sources. The University of Oslo and NTNU are prioritised for talks about reusing exam questions. No patient data.
