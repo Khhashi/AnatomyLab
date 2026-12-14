@@ -12,6 +12,9 @@ AI-powered learning platform for medical students. Explore human anatomy in 3D, 
 
 **[Prosjektplan](docs/PLAN.md)** | **[Arkitektur](docs/ARCHITECTURE.md)** | **[Design](docs/DESIGN.md)** | **[Bidrag](CONTRIBUTING.md)**
 
+> [!WARNING]
+> **Planleggingsfase:** Appen er ikke bygget ennå. AnatomyLab er et læringsverktøy, ikke for diagnostikk eller kliniske beslutninger. Medisinsk innhold må kvalitetssikres før bruk.
+
 ## Planlagte funksjoner
 
 - Utforsk menneskekroppen i 3D, lag for lag
@@ -34,5 +37,3 @@ Next.js, TypeScript, Tailwind CSS · Three.js, React Three Fiber · OpenAI API �
 - [Retningslinjer for god oppførsel](CODE_OF_CONDUCT.md)
 - [Sikkerhetspolicy](SECURITY.md)
 - [MIT-lisens](LICENSE) ([engelsk original](LICENSE.en.md))
-
-AnatomyLab er i planleggingsfasen. Det er et læringsverktøy, ikke for diagnostikk eller kliniske beslutninger. Medisinsk innhold må kvalitetssikres før bruk.
